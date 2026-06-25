@@ -1,0 +1,232 @@
+    {
+      "heading": "G9_Household Bills",
+  "topics": [
+    {
+      "heading": "Household Bills",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": ["The first step in calculating any utility bill involving a meter is finding out how much energy or water was actually consumed. A household's previous electricity meter reading was 31,240 and the present reading is 31,890. Calculate the number of units used.<br>The number of units used is ______."],
+    "input": [""],
+    "answer": ["650"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["A gas meter shows a present reading of 22,480 and a previous reading of 22,105. How many units of gas were consumed during this billing period?"],
+    "options": [
+      "275",
+      "375",
+      "22105",
+      "44585"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Once the units are found, we must calculate their cost. A family used 300 units of electricity. If the cost per unit is 18 cents, calculate the total cost of the electricity used in dollars.<br>The cost of the electricity used is $______."],
+    "input": [""],
+    "answer": ["54"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["A business used 1,500 units of water. The water company charges $0.14 per unit. What is the total cost for the units of water consumed?"],
+    "options": [
+      "$21.00",
+      "$210.00",
+      "$150.00",
+      "$2,100.00"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Utility companies often charge a fixed fee just for being connected to their network, regardless of how much energy you use. If the cost of electricity used is $82.20 and the fixed standing charge is $17.80, calculate the total amount of the bill before VAT is applied.<br>The amount before VAT is $______."],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["A monthly phone bill includes a line rental fee (standing charge) of $25.00, call charges amounting to $38.60, and a network maintenance levy of $6.40. What is the total subtotal before any tax is added?"],
+    "options": [
+      "$63.60",
+      "$70.00",
+      "$38.60",
+      "$31.40"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["The final step is adding government tax. A gas bill has a subtotal (Amount before VAT) of $240. If the VAT rate is 15%, calculate the exact amount of tax that will be added to the bill.<br>The VAT amount is $______."],
+    "input": [""],
+    "answer": ["36"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["A household's electricity bill amounts to $300 before VAT. If VAT is charged at a rate of 12%, what is the final Total Bill to be paid?"],
+    "options": [
+      "$36.00",
+      "$312.00",
+      "$336.00",
+      "$360.00"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Calculate the final total for an electricity bill using the following information:<br>Previous meter reading: 24,100<br>Present meter reading: 24,600<br>Cost per unit: 24 cents<br>Standing charge: $30.00<br>VAT on total bill: 8%"],
+    "options": [
+      "$150.00",
+      "$162.00",
+      "$120.00",
+      "$129.60"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Two energy providers offer different pricing plans.<br>Plan A charges a $35 standing charge and 14 cents per unit.<br>Plan B charges a $15 standing charge and 19 cents per unit.<br>If a family uses exactly 400 units of electricity in a month, which company is cheaper and by how much? (Ignore VAT for this question)."],
+    "options": [
+      "Plan A is cheaper by $10.00.",
+      "Plan B is cheaper by $10.00.",
+      "Plan A is cheaper by $20.00.",
+      "Both companies cost exactly the same."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Working backwards: A customer's water bill subtotal (Amount before VAT) came to $185.00. If the fixed standing charge is $35.00 and water is billed at 20 cents per unit, how many units of water did the customer use?"],
+    "options": [
+      "650 units",
+      "750 units",
+      "925 units",
+      "1,100 units"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["A household's total gas bill, exactly inclusive of a 15% VAT rate, is $460.00. What was the amount of the bill before the VAT was added?<br>The amount before VAT was $______."],
+    "input": [""],
+    "answer": ["400"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["Consider a mobile phone contract. A user pays a flat line rental of $25 per month, which includes 200 free minutes of calls. Any calls beyond the free 200 minutes are charged at 12 cents per minute. In August, the user made a total of 450 minutes of calls. If VAT is 10%, calculate the final total bill for August."],
+    "options": [
+      "$55.00",
+      "$60.50",
+      "$65.00",
+      "$79.20"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["The present reading on an electricity meter is 82,400. The previous reading is missing due to a smudge on the paper. However, the bill states that the cost of electricity used (before any standing charges or VAT) is $360.00. If electricity costs 15 cents per unit, find the missing previous meter reading.<br>The previous meter reading was ______."],
+    "input": [""],
+    "answer": ["80000"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["True or False: If a business closes its warehouse for an entire month and shuts off the main water valve so that exactly zero units of water are consumed, their total water bill for that month will automatically be $0.00."],
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["A bill shows a \"Present Reading\" of 15,350 and a \"Previous Reading\" of 14,850. The unit price is $0.18. The standing charge is $35.00. If the final total bill to be paid is $135.00, what percentage rate of VAT was applied?"],
+    "options": [
+      "5%",
+      "8%",
+      "10%",
+      "12%"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Some electricity suppliers charge different rates depending on the time of day to encourage off-peak usage. A household used 300 units at the Day Rate (22 cents per unit) and 400 units at the Night Rate (11 cents per unit). If the standing charge is $40.00 and VAT is added at 5%, calculate the total bill."],
+    "options": [
+      "$150.00",
+      "$157.50",
+      "$194.00",
+      "$136.50"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Instead of a flat monthly fee, a gas company calculates its standing charge on a daily basis. A customer's meter is read after a period of exactly 60 days. The standing charge is 40 cents per day. During this period, the customer used 200 units of gas at a rate of 60 cents per unit. If a 10% VAT rate applies, what is the final bill?<br>The final bill is $______."],
+    "input": [""],
+    "answer": ["158.40"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["Water companies often use a \"stepped\" billing system to discourage excessive consumption. A supplier charges a $20.00 standing charge, plus:<br>$1.20 per unit for the first 40 units.<br>$1.00 per unit for the next 30 units.<br>$0.80 per unit for any units over 70.<br>Calculate the total bill for a household that uses exactly 85 units of water (assume 0% VAT)."],
+    "options": [
+      "$110.00",
+      "$90.00",
+      "$98.00",
+      "$125.00"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["A mobile phone 'bill-pay' contract has a fixed monthly charge of $30.00. This fixed charge includes 200 free call minutes and 100 free text messages. Any additional usage is billed at 12 cents per extra minute and 5 cents per extra text. In a given month, a user makes 250 minutes of calls and sends 140 text messages. Calculate the subtotal of the bill before VAT."],
+    "options": [
+      "$30.00",
+      "$38.00",
+      "$42.50",
+      "$58.00"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": ["Let's work backwards with a complex phone bill. Using the exact same tariff as the previous question (Fixed charge = $30.00, 150 free mins, 50 free texts, extra mins = 20 cents, extra texts = 10 cents).<br>During September, Liam used exactly 190 minutes of call-time and sent 'x' text messages. If his final bill (assuming 0% VAT) amounted to $45.00, find the total number of text messages he sent.<br>The total number of text messages sent was ______."],
+    "input": [""],
+    "answer": ["120"]
+  },
+  {
+    "questionNo": 22,
+    "question": ["Maya is comparing three different mobile phone tariffs. She knows she reliably uses exactly 300 minutes of call time every month.<br>Tariff 1: $15 fixed per month, plus 15 cents per minute.<br>Tariff 2: $25 fixed per month, plus 10 cents per minute.<br>Tariff 3: $40 fixed per month, plus 4 cents per minute.<br>Which tariff should she choose to get the cheapest deal for her specific usage?"],
+    "options": [
+      "Tariff 1",
+      "Tariff 2",
+      "Tariff 3",
+      "They all cost the same"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": ["Similar to utility bills, wages and overtime rely on combining base rates with variable extra rates. Mark earns $18.00 per hour for a basic working week of 38 hours. Any overtime hours worked beyond this are paid at 'time and a half' (1.5 times the basic rate). If Mark works a total of 45 hours in one week, what is his total gross pay?<br>His total gross pay is $______."],
+    "input": [""],
+    "answer": ["873"]
+  },
+  {
+    "questionNo": 24,
+    "question": ["When travelling for business, a sales representative is allowed to claim travel expenses at a tiered rate: 80 cents per kilometre for the first 150 kilometres, and 50 cents per kilometre for the remainder of the journey. How much can he claim for a single journey of 320 kilometres?"],
+    "options": [
+      "$170.00",
+      "$205.00",
+      "$256.00",
+      "$235.00"
+    ],
+    "answer": 1
+  }
+
+
+]
+
+
+    }
+  ]
+}
